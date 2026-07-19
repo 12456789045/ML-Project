@@ -1,0 +1,78 @@
+# Import os --->to interact with the underliying operating syste
+# Import Sys--->to access system-specific parameters and functions 
+that interact directly with the Python interpreter and runtime 
+environment
+
+# dataclasses--->automatically generates boilerplate methods like 
+__init__(), __repr__(), and __eq__() for user-defined classes based on 
+type hints. It eliminates repetitive code when creating classes that 
+primarily exist to store data.
+
+os.makedirs--->to create the desire file\folder in the desired location.
+
+# Logging-->to track events, diagnose issues, and record application 
+behavior
+INFO (20): Confirmation that things are functioning normally.
+#DATA Ingestion:
+the process of collecting, transferring, and loading raw 
+data from various sources (like APIs, databases, and flat 
+files) into a target system or storage infrastructure for 
+analysis.
+
+algorithm for data_ingestion.py
+1.import all necessary library:
+(os,sys,pandas)
+2.from already created file (exception.py,logger.py)
+import functions CustomException & Logging.
+3.from sklearn library import train_test_split use to split data for 
+training and testing purpose
+4.from dataclasses import dataclasses
+5.create class called as DataIngestionConfig().
+---->For Input purpose
+6.use decorator to define your class varaible.
+7.create a class variable to save the train data in the created path
+(train_data_path:str=os.path.join('artifacts',"train.csv")
+similar for test data and Raw Data.
+8.create a class name DataIngestion :
+---create a function create a variable and call DataIngestionConfig to
+store all the path in the varaible.
+9.Create another function to read the database
+use try---except block for exception handling
+also in try block read the desired dataset.
+use os.makedirs -->give the path(self.function.data_path),exist_ok=True)
+10.use train_test_split for train dataset,test dataset.
+then save that in format of csv.
+11.After all then return the data_path\
+Now,In except block raise CustomException.
+
+
+## Data Transformation:-
+1.import necessary library
+(sys,numpy,dataclasses,pandas,sklearn.columntransformer/impute/onehotencoder
+/pipeline/StandarScaler)
+2.create class Data_TranformationConfig:
+create and object to save trained-model path.
+3.create another class name as DataTranformation--->for input data purpose
+create function to create all pickel file which covert categorical to numerical.
+features
+use try/except block:
+in try block their is numerical_features and other_fetures
+4.then create a numerical pipeline in which two steps
+a.imputer for dealing outlier strategy use is median.
+b.scaler to handel standerscaler.
+5.Create a Categorical Pipeline:
+steps
+a.to Handel missing values imputer.simpleimputer strategy=mode
+b.onehotencoder
+c.standerscaling
+after exception block ends create anoter function.
+initate_data_transformation  to read the splited dataset and initiate the transformation.
+in try block fit the model on training data
+
+
+
+## np.c_:- concatenates arrays along their second axis (columns).
+
+
+##Utils
+import all necessary library
