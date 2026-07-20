@@ -7,4 +7,5 @@ xgboost
 scikit-learn
 ipykernel
 dill
+flask
 -e .
