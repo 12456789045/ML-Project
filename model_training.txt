@@ -1,0 +1,21 @@
+#MODEL TRAINING
+1.import all necessary libraries
+from sklearn import all models also the accuracy checker functions.
+try all algorithm to  train a model to get best fit model.
+2.link files like exception.py,looger.py & utils.py
+3.create a configuration class called ModelTrainingConfig with decorater dataclass
+4.then link the model.pkl to train the model.
+5.create another class ModelTrainer
+in it create a function which use to call the class 
+then create a funtion name initiate_model+trainer give two arguments(self,
+train_array,test_array)
+6 now in that,use try and except block
+in try block first split train and test input data.
+train_array[:,:-1],neglect last column
+train_array[:,-1],taking all rows and column
+similar to test_array
+7.create a dict to store all desired models
+8.model_report
+9.add exception block
+10.After it create a function name as evaluate_models(X_tarin,y_train,X_test,y_test,models)
+argumenst and create a try except block
