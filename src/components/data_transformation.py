@@ -12,6 +12,7 @@ from src.logger import logging
 from src.utils import save_object 
 
 
+
 @dataclass
 class Data_Transformationconfig:
     preprocessor_obj=os.path.join("artifacts","preprocessor.pkl")
